@@ -1,0 +1,17 @@
+
+:root{
+  --bg:#0b0b0b;
+  --panel:#121212;
+  --accent:#f0c75e;
+  --font: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+html,body{height:100%;margin:0;background:var(--bg);color:#eee;font-family:var(--font);display:flex;align-items:center;justify-content:center;}
+canvas{box-shadow: 0 10px 30px rgba(0,0,0,0.6);border-radius:8px;background:linear-gradient(180deg,#0f1720,#071018);}
+#ui{position:fixed;left:16px;top:16px;right:16px;pointer-events:none}
+#title{font-size:20px;font-weight:700;margin-bottom:6px;pointer-events:auto;display:inline-block;background:rgba(255,255,255,0.03);padding:6px 10px;border-radius:8px}
+#title .dot{color:#e74c3c;margin:0 6px}
+#score{position:fixed;right:20px;top:18px;background:rgba(255,255,255,0.03);padding:6px 10px;border-radius:8px;pointer-events:auto}
+#controls, #footer{position:fixed;left:16px;bottom:16px;right:16px;pointer-events:auto;opacity:0.85;font-size:13px;background:rgba(255,255,255,0.02);padding:8px;border-radius:8px}
+#controls{bottom:72px}
+.leader{font-weight:700;color:var(--accent)}
+small{opacity:0.8}
